@@ -1,53 +1,66 @@
-# SELYM-ZIP MAN
+# SELYM ZIP MAN
 
-**SELYM-ZIP MAN**, Python ve Pygame kullanılarak geliştirilmiş bir 2D engelden kaçma oyunudur. Oyuncu, karşısından gelen düşmanlardan kaçarak mümkün olduğunca uzun süre hayatta kalmaya çalışır. Oyun, temel animasyonlar, çarpışma kontrolü ve skor sistemi içerir.
+> A compact 2D Pygame platformer prototype focused on movement, collision, collectibles and survival.
 
-## 🎮 Oyun Özellikleri
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-2.1%2B-2E8B57)
 
-- Oyuncu karakteri sağa ve sola hareket eder.
-- Rastgele konumlanan düşmanlar yukarıdan düşer.
-- Skor hayatta kalma süresine göre artar.
-- Çarpışma durumunda oyun sona erer.
-- "Tekrar Dene" seçeneği ile yeniden başlatılabilir.
+SELYM ZIP MAN is a desktop game built with Python and Pygame. Control the character, collect items, avoid the moving hazard and try to keep all three lives.
 
-## 🛠 Kullanılan Teknolojiler
+## Features
 
-- Python 3.x
-- [Pygame](https://www.pygame.org/)
+- Animated player character with left/right movement and double jump
+- Sprite-mask collision detection
+- Collectible score system
+- Three-life system and visual damage feedback
+- Restart flow after game over
+- Pixel-art game assets and screenshots
 
-## 🚀 Kurulum ve Çalıştırma
+## Controls
 
-1. Projeyi klonlayın:
+| Key | Action |
+| --- | --- |
+| `A` / `←` | Move left |
+| `D` / `→` | Move right |
+| `Space` | Jump / double jump |
+| `R` | Restart after game over |
 
-   ```bash
-   git clone https://github.com/kullaniciadi/selym-zipman.git
-   cd selym-zipman
+## Run locally
 
-Gerekli bağımlılığı yükleyin:
-  pip install pygame
+### Requirements
 
-Oyunu başlatın:
-  python main.py
+- Python 3.10 or newer
+- Pygame
 
-### 📦 Kullanılan Kaynaklar ve Varlıklar (Assets)
+### Installation
 
-Bu projede kullanılan oyun görselleri ve grafik varlıklar aşağıdaki kaynaklardan alınmıştır:
+```bash
+git clone https://github.com/isaergisi/selym.git
+cd selym
+python -m pip install pygame
+python main.py
+```
 
-- 🎨 [OpenGameArt.org](https://opengameart.org/)  
-  Ücretsiz ve açık lisanslı oyun varlıkları sunan bir platformdur. Projedeki bazı görseller ve arka planlar buradan alınmıştır.
+## Project structure
 
-- 🎮 [Kenney.nl](https://kenney.nl/assets)  
-  Kaliteli 2D/3D oyun varlıkları sağlayan popüler bir kaynaktır. Oyuncu karakteri ve kullanıcı arayüzü öğeleri Kenney tarafından sağlanan varlık paketlerinden alınmıştır.
+```text
+assets/       Game sprites, backgrounds and UI resources
+images/       Gameplay screenshots used in this README
+main.py       Game loop and gameplay implementation
+player.py     Player-related prototype module
+utils.py      Sprite and block loading helpers
+```
 
+## Screenshots
 
-##  Oyun Görselleri
+| Start screen | Gameplay | Game over |
+| --- | --- | --- |
+| ![Start screen](images/1.jpg) | ![Gameplay](images/2.jpg) | ![Game over](images/3.jpg) |
 
-![Oyun Başlangıcı](./images/1.jpg)  
+## Assets and attribution
 
+This project includes third-party visual assets. Asset credits are retained for [OpenGameArt](https://opengameart.org/) and [Kenney](https://kenney.nl/assets). Their original licence terms apply to the corresponding assets.
 
-![Oyun Anı](./images/2.jpg)  
+## Author
 
-
-![Oyun Bitti](./images/3.jpg)  
-
-
+Created by [İsa Ergişi](https://github.com/isaergisi).

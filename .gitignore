@@ -1,0 +1,19 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments and local dependency folders
+.venv/
+venv/
+env/
+.pythonlibs/
+
+# Tooling and editor files
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
